@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Empresa</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #4F46E5, #06B6D4);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 40px;
+            border-radius: 16px;
+            backdrop-filter: blur(8px);
+            width: 90%;
+            max-width: 600px;
+        }
+        h1 {
+            margin-bottom: 10px;
+            font-size: 40px;
+        }
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: block;
+            margin: 10px auto;
+            padding: 14px 20px;
+            width: 80%;
+            max-width: 300px;
+            text-decoration: none;
+            background: #fff;
+            color: #000;
+            font-weight: bold;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #e5e5e5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Django Empresa</h1>
+    <p>Escolha uma das seções abaixo:</p>
+
+    <a href="/produtos/" class="btn">🛒 Produtos</a>
+    <a href="/clientes/" class="btn">👥 Clientes</a>
+    <a href="/contatos/" class="btn">📞 Contatos</a>
+    <a href="/contas/login/" class="btn">🔐 Login</a>
+    <a href="/admin/" class="btn">⚙️ Administração</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #4F46E5, #06B6D4);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 40px;
+            border-radius: 16px;
+            backdrop-filter: blur(8px);
+            width: 90%;
+            max-width: 700px;
+        }
+        h1 { margin-bottom: 20px; font-size: 36px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255,255,255,0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+        th {
+            background: rgba(0,0,0,0.2);
+            font-size: 18px;
+        }
+        a.btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #fff;
+            color: #000;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: .3s;
+        }
+        a.btn:hover { background: #e5e5e5; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Produtos</h1>
+
+    <table>
+        <tr>
+            <th>Nome</th>
+            <th>Preço</th>
+            <th>Categoria</th>
+        </tr>
+        {% for produto in produtos %}
+        <tr>
+            <td>{{ produto.nome }}</td>
+            <td>R$ {{ produto.preco }}</td>
+            <td>{{ produto.categoria }}</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="3">Nenhum produto registrado.</td></tr>
+        {% endfor %}
+    </table>
+
+    <a href="/" class="btn">⬅ Voltar</a>
+</div>
+
+</body>
+</html>
